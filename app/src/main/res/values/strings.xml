@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arquivos Livres</string>
+
+    <!-- Permissão -->
+    <string name="perm_title">Acesso aos arquivos</string>
+    <string name="perm_body">Para gerenciar seus arquivos, o app precisa de acesso a todos os arquivos do aparelho. Tudo acontece offline: o app nem tem permissão de internet.</string>
+    <string name="perm_button">Conceder acesso</string>
+
+    <!-- Início -->
+    <string name="home_storage">Armazenamento</string>
+    <string name="home_quick">Acesso rápido</string>
+    <string name="home_categories">Categorias</string>
+    <string name="storage_internal">Armazenamento interno</string>
+    <string name="storage_external">Cartão SD / USB (%1$s)</string>
+    <string name="storage_usage">%1$s livres de %2$s</string>
+    <string name="folder_download">Downloads</string>
+    <string name="folder_camera">Câmera</string>
+    <string name="folder_pictures">Fotos</string>
+    <string name="folder_movies">Filmes</string>
+    <string name="folder_music">Música</string>
+    <string name="folder_documents">Documentos</string>
+    <string name="cat_images">Imagens</string>
+    <string name="cat_videos">Vídeos</string>
+    <string name="cat_audio">Áudio</string>
+    <string name="cat_documents">Documentos</string>
+    <string name="cat_apks">APKs</string>
+    <string name="cat_archives">Compactados</string>
+
+    <!-- Barras e menus -->
+    <string name="trash">Lixeira</string>
+    <string name="settings">Configurações</string>
+    <string name="search">Buscar</string>
+    <string name="search_hint">Buscar nesta pasta…</string>
+    <string name="back">Voltar</string>
+    <string name="more">Mais opções</string>
+    <string name="close">Fechar</string>
+    <string name="selected_n">%1$d selecionado(s)</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_cut">Recortar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_rename">Renomear</string>
+    <string name="action_share">Compartilhar</string>
+    <string name="action_zip">Compactar (ZIP)</string>
+    <string name="action_unzip">Extrair aqui</string>
+    <string name="action_info">Detalhes</string>
+    <string name="action_select_all">Selecionar tudo</string>
+    <string name="action_new_folder">Nova pasta</string>
+    <string name="action_new_file">Novo arquivo</string>
+    <string name="action_sort">Ordenar…</string>
+    <string name="action_refresh">Atualizar</string>
+    <string name="show_hidden">Mostrar arquivos ocultos</string>
+    <string name="paste_here">Colar aqui</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+    <string name="create">Criar</string>
+    <string name="restore">Restaurar</string>
+    <string name="delete_forever">Excluir definitivamente</string>
+    <string name="empty_trash">Esvaziar lixeira</string>
+    <string name="clip_copy_n">%1$d item(ns) para copiar</string>
+    <string name="clip_cut_n">%1$d item(ns) para mover</string>
+
+    <!-- Rótulos de campos -->
+    <string name="label_name">Nome</string>
+    <string name="label_folder_name">Nome da pasta</string>
+    <string name="label_file_name">Nome do arquivo</string>
+    <string name="label_zip_name">Nome do arquivo ZIP</string>
+
+    <!-- Listas vazias -->
+    <string name="empty_folder">Pasta vazia</string>
+    <string name="nothing_found">Nada encontrado</string>
+    <string name="search_min">Digite ao menos 2 letras</string>
+    <string name="trash_empty">A lixeira está vazia</string>
+
+    <!-- Excluir -->
+    <string name="delete_title">Excluir %1$d item(ns)?</string>
+    <string name="delete_to_trash">Os itens vão para a lixeira e ficam lá por 30 dias.</string>
+    <string name="delete_permanent_check">Excluir definitivamente (sem lixeira)</string>
+    <string name="delete_permanent_warn">Esta ação não pode ser desfeita.</string>
+    <string name="empty_trash_confirm">Apagar tudo da lixeira definitivamente?</string>
+
+    <!-- Configurações -->
+    <string name="settings_trash">Usar lixeira</string>
+    <string name="settings_trash_desc">Itens excluídos ficam 30 dias na lixeira antes de sumir de vez.</string>
+    <string name="settings_sort">Ordenação</string>
+    <string name="sort_name">Nome</string>
+    <string name="sort_date">Data</string>
+    <string name="sort_size">Tamanho</string>
+    <string name="sort_type">Tipo</string>
+    <string name="sort_ascending">Ordem crescente</string>
+    <string name="about_title">Sobre</string>
+    <string name="about_body">Arquivos Livres %1$s\nCódigo aberto (GPL-3.0). Sem anúncios, sem rastreadores e sem permissão de internet.</string>
+    <string name="about_source">Código-fonte no GitHub</string>
+
+    <!-- Detalhes -->
+    <string name="info_name">Nome</string>
+    <string name="info_path">Local</string>
+    <string name="info_size">Tamanho</string>
+    <string name="info_modified">Modificado em</string>
+    <string name="info_items">Itens</string>
+    <string name="info_calculating">Calculando…</string>
+    <string name="n_items">%1$d item(ns)</string>
+
+    <!-- Mensagens -->
+    <string name="working">Trabalhando…</string>
+    <string name="msg_done">Pronto</string>
+    <string name="msg_failed_n">%1$d item(ns) não puderam ser processados</string>
+    <string name="msg_zip_done">ZIP criado: %1$s</string>
+    <string name="msg_unzip_done">Extraído em: %1$s</string>
+    <string name="err_cannot_read">Não foi possível ler esta pasta</string>
+    <string name="err_invalid_name">Nome inválido</string>
+    <string name="err_exists">Já existe um item com esse nome</string>
+    <string name="err_generic">Algo deu errado</string>
+    <string name="err_no_app">Nenhum app encontrado para abrir este arquivo</string>
+</resources>

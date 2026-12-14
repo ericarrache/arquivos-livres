@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Free Files</string>
+
+    <string name="perm_title">File access</string>
+    <string name="perm_body">To manage your files, the app needs access to all files on the device. Everything happens offline: the app does not even have the internet permission.</string>
+    <string name="perm_button">Grant access</string>
+
+    <string name="home_storage">Storage</string>
+    <string name="home_quick">Quick access</string>
+    <string name="home_categories">Categories</string>
+    <string name="storage_internal">Internal storage</string>
+    <string name="storage_external">SD card / USB (%1$s)</string>
+    <string name="storage_usage">%1$s free of %2$s</string>
+    <string name="folder_download">Downloads</string>
+    <string name="folder_camera">Camera</string>
+    <string name="folder_pictures">Pictures</string>
+    <string name="folder_movies">Movies</string>
+    <string name="folder_music">Music</string>
+    <string name="folder_documents">Documents</string>
+    <string name="cat_images">Images</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_documents">Documents</string>
+    <string name="cat_apks">APKs</string>
+    <string name="cat_archives">Archives</string>
+
+    <string name="trash">Trash</string>
+    <string name="settings">Settings</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search this folder…</string>
+    <string name="back">Back</string>
+    <string name="more">More options</string>
+    <string name="close">Close</string>
+    <string name="selected_n">%1$d selected</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_cut">Cut</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_share">Share</string>
+    <string name="action_zip">Compress (ZIP)</string>
+    <string name="action_unzip">Extract here</string>
+    <string name="action_info">Details</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_new_folder">New folder</string>
+    <string name="action_new_file">New file</string>
+    <string name="action_sort">Sort…</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="show_hidden">Show hidden files</string>
+    <string name="paste_here">Paste here</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="create">Create</string>
+    <string name="restore">Restore</string>
+    <string name="delete_forever">Delete permanently</string>
+    <string name="empty_trash">Empty trash</string>
+    <string name="clip_copy_n">%1$d item(s) to copy</string>
+    <string name="clip_cut_n">%1$d item(s) to move</string>
+
+    <string name="label_name">Name</string>
+    <string name="label_folder_name">Folder name</string>
+    <string name="label_file_name">File name</string>
+    <string name="label_zip_name">ZIP file name</string>
+
+    <string name="empty_folder">Empty folder</string>
+    <string name="nothing_found">Nothing found</string>
+    <string name="search_min">Type at least 2 letters</string>
+    <string name="trash_empty">The trash is empty</string>
+
+    <string name="delete_title">Delete %1$d item(s)?</string>
+    <string name="delete_to_trash">Items go to the trash and stay there for 30 days.</string>
+    <string name="delete_permanent_check">Delete permanently (skip trash)</string>
+    <string name="delete_permanent_warn">This cannot be undone.</string>
+    <string name="empty_trash_confirm">Permanently delete everything in the trash?</string>
+
+    <string name="settings_trash">Use trash</string>
+    <string name="settings_trash_desc">Deleted items stay in the trash for 30 days before being removed for good.</string>
+    <string name="settings_sort">Sorting</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_type">Type</string>
+    <string name="sort_ascending">Ascending order</string>
+    <string name="about_title">About</string>
+    <string name="about_body">Free Files %1$s\nOpen source (GPL-3.0). No ads, no trackers and no internet permission.</string>
+    <string name="about_source">Source code on GitHub</string>
+
+    <string name="info_name">Name</string>
+    <string name="info_path">Location</string>
+    <string name="info_size">Size</string>
+    <string name="info_modified">Modified</string>
+    <string name="info_items">Items</string>
+    <string name="info_calculating">Calculating…</string>
+    <string name="n_items">%1$d item(s)</string>
+
+    <string name="working">Working…</string>
+    <string name="msg_done">Done</string>
+    <string name="msg_failed_n">%1$d item(s) could not be processed</string>
+    <string name="msg_zip_done">ZIP created: %1$s</string>
+    <string name="msg_unzip_done">Extracted to: %1$s</string>
+    <string name="err_cannot_read">Could not read this folder</string>
+    <string name="err_invalid_name">Invalid name</string>
+    <string name="err_exists">An item with that name already exists</string>
+    <string name="err_generic">Something went wrong</string>
+    <string name="err_no_app">No app found to open this file</string>
+</resources>
