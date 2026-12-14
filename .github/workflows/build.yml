@@ -34,9 +34,20 @@ jobs:
           name: arquivos-livres-apk
           path: arquivos-livres.apk
 
-      - name: Publicar na aba Releases (só em tags v*)
+      - name: Publicar release versionada (tags v*)
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
           files: arquivos-livres.apk
           generate_release_notes: true
+
+      - name: Atualizar release "última versão" (push na main)
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ultima-versao
+          name: Última versão (build automático)
+          target_commitish: ${{ github.sha }}
+          body: APK compilado automaticamente a partir do último commit da branch main.
+          files: arquivos-livres.apk
+          make_latest: "true"

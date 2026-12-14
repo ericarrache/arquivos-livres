@@ -19,7 +19,7 @@ O app nem declara a permissão `INTERNET` no manifesto: ele não tem como enviar
 
 ## Instalar
 
-Baixe o `arquivos-livres.apk` na aba [Releases](../../releases) (ou nos artefatos da última execução em *Actions*) e abra no celular. Android 8.0 ou superior.
+Baixe o `arquivos-livres.apk` na aba [Releases](../../releases) (release "Última versão", atualizada a cada push na `main`) e abra no celular. Android 8.0 ou superior.
 
 Na primeira abertura o app pede o acesso a "todos os arquivos", necessário para qualquer gerenciador de arquivos.
 
